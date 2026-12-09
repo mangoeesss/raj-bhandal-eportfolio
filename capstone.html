@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en-CA" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Capstone: Wildfire mitigation for rural BC power lines · Raj Bhandal</title>
+<meta name="description" content="ENGR 499 capstone for FortisBC Electric: detection, fusing and contact-prevention options for a high-risk rural feeder.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1511">
+<meta property="og:title" content="Capstone: Wildfire mitigation for rural BC power lines · Raj Bhandal">
+<meta property="og:description" content="ENGR 499 capstone for FortisBC Electric: detection, fusing and contact-prevention options for a high-risk rural feeder.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1511'/%3E%3Cpath d='M32 12v42M18 20h28M24 20l8 8 8-8' stroke='%23ff6b2c' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(d){d.classList.replace("no-js","js");try{if(sessionStorage.getItem("rb-seen"))d.classList.add("no-preload","curtain-in")}catch(e){}setTimeout(function(){if(!window.__rb){d.classList.remove("js","curtain-in");d.classList.add("no-js","no-preload")}},4000)})(document.documentElement);</script>
+<script src="assets/js/thermal.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</head>
+<body id="top" data-theme="dark">
+<a class="skip" href="#main">Skip to content</a>
+<div class="preloader" aria-hidden="true"><div class="pl-mark">Raj<b>B</b></div><p class="eyebrow pl-cap">Electrical engineering · UBC Okanagan</p><div class="pl-count">000</div><div class="pl-bar"></div></div>
+<div class="curtain" aria-hidden="true"><i></i><i></i></div>
+<div class="progress" aria-hidden="true"></div>
+<header class="hdr">
+  <a class="logo" href="index.html" aria-label="Raj Bhandal, home"><span class="logo-a">Raj</span><span class="logo-b">Bhandal</span></a>
+  <nav class="nav" aria-label="Pages"><a href="index.html">About</a><a href="capstone.html" aria-current="page">Capstone</a><a href="reflection.html">Reflection</a></nav>
+  <div class="hdr-r">
+    <a class="pill" href="mailto:rajkanver.bhandal@gmail.com" data-magnetic><span>Email me</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M5.5 3H13v7.5"/></svg></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-magnetic><i></i><i></i><span class="sr">Menu</span></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="contours"></div>
+  <nav aria-label="Menu"><ol><li><a href="index.html"><span class="n">01</span><span class="t"><span class="main">About me</span><span class="alt" aria-hidden="true">about me</span></span></a></li><li><a href="capstone.html" aria-current="page"><span class="n">02</span><span class="t"><span class="main">Capstone</span><span class="alt" aria-hidden="true">capstone</span></span></a></li><li><a href="reflection.html"><span class="n">03</span><span class="t"><span class="main">Reflection</span><span class="alt" aria-hidden="true">reflection</span></span></a></li></ol></nav>
+  <div class="menu-foot"><a href="mailto:rajkanver.bhandal@gmail.com">rajkanver.bhandal@gmail.com</a><a href="https://www.linkedin.com/in/raj-bhandal/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<main id="main">
+
+<section class="hero hero--cap" data-theme="dark" aria-labelledby="cap-title">
+  <canvas class="thermal" data-thermal="hero" data-seed="13" data-intensity="1.35" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="eyebrow hero-eyebrow"><span class="dot"></span>ENGR 499 capstone · Team ESTI-S5</p>
+    <h1 class="cap-title" id="cap-title"><span class="l" data-chars>Wildfire</span> <span class="l" data-chars>mitigation</span> <span class="l3">for rural BC power lines</span></h1>
+    <div class="hero-foot">
+      <p class="hero-sub">ENGR 499 capstone for FortisBC Electric. Team ESTI-S5 is working out which detection, fusing and contact-prevention measures could stop a high-risk rural line from starting a fire.</p>
+      <div class="btns">
+        <a class="btn btn-ember" href="#evolution" data-magnetic>How the design evolved</a>
+        <a class="btn btn-ghost" href="#explorer" data-magnetic>Try the fault explorer</a>
+      </div>
+    </div>
+  </div>
+  <aside class="now-card" aria-label="Project status"><span class="eyebrow"><i class="pulse"></i>Next milestone</span><strong>Feeder model</strong><span class="d">January to April 2027</span></aside>
+  <div class="scroll-cue" aria-hidden="true">Scroll</div>
+</section>
+
+<section data-theme="dark" aria-label="Project in numbers">
+  <div class="stats">
+    <div class="stat"><span class="stat-n" data-count-to="2">0</span><span class="stat-l">ignition paths today's protection leaves open</span></div>
+    <div class="stat"><span class="stat-n" data-count-to="9">0</span><span class="stat-l">detection, fusing and contact-prevention options compared</span></div>
+    <div class="stat"><span class="stat-n" data-count-to="27">0</span><span class="stat-l">failure modes analysed in the FMEA</span></div>
+    <div class="stat"><span class="stat-n"><span class="from">863</span><span class="arr">→</span><span data-count-from="863" data-count-to="462">863</span></span><span class="stat-l">total risk priority after proposed actions (team estimate)</span></div>
+  </div>
+</section>
+
+<section class="section" data-theme="dark" id="problem">
+  <div class="contours"></div>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>01 · The problem</p>
+      <h2 class="h-display" data-split>The problem, in <em>plain terms</em></h2>
+    </div>
+    <p class="big-statement" style="text-align:left;max-width:22ch;margin:0 0 clamp(40px,5vw,70px)" data-scrub>A branch touching a line, or a broken wire on dry ground, can draw so <em>little current</em> that the protection equipment <em>never notices</em> it, so it <em>keeps arcing.</em></p>
+    <div class="two-col lead" data-reveal>
+      <p>The standard fuses on these lines also clear a fault by blowing hot gas and particles out of a tube. When nothing else is in place, a utility's last option on a bad fire day is to cut power to a whole area with a public safety power shutoff [1].</p>
+      <p>Our goal is a recommendation for one high-risk feeder that closes both ignition paths, backed by a risk assessment and a cost-benefit case.</p>
+    </div>
+    <div class="figs">
+      <figure class="fig fig--l" data-reveal="clip"><a class="fig-zoom" href="assets/img/figures/fig3-detection-gap.png" target="_blank" rel="noopener" data-cursor="Zoom" aria-label="Open Figure 1 full size"><img src="assets/img/figures/fig3-detection-gap.png" width="1600" height="660" loading="lazy" decoding="async" alt="Figure 1: The detection gap"></a><figcaption><b>Figure 1</b><span>Why overcurrent protection misses high-impedance faults: their current overlaps normal load, so a pickup low enough to catch them would trip on everyday load [3]. Conceptual; positions show order, not values.</span></figcaption></figure>
+      <figure class="fig fig--r" data-reveal="clip"><a class="fig-zoom" href="assets/img/figures/fig2-ignition-paths.png" target="_blank" rel="noopener" data-cursor="Zoom" aria-label="Open Figure 2 full size"><img src="assets/img/figures/fig2-ignition-paths.png" width="1600" height="700" loading="lazy" decoding="async" alt="Figure 2: Two ignition paths"></a><figcaption><b>Figure 2</b><span>The two ignition paths. (1) An expulsion fuse vents hot gas and particles when it clears a fault [2]. (2) A high-impedance fault can draw too little current for the recloser or fuse to act [3]. Generic feeder, not a real FortisBC line.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-theme="dark" id="evolution">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>02 · Process</p>
+      <h2 class="h-display" data-split>How the design <em>evolved</em></h2>
+      <p class="lead muted" data-reveal style="max-width:48ch;margin:0">Each step below came out of a client meeting or a team review.</p>
+    </div>
+    <figure class="fig " data-reveal="clip"><a class="fig-zoom" href="assets/img/figures/fig1-design-evolution.png" target="_blank" rel="noopener" data-cursor="Zoom" aria-label="Open Timeline full size"><img src="assets/img/figures/fig1-design-evolution.png" width="1600" height="560" loading="lazy" decoding="async" alt="Timeline: design decisions, October 2026 to April 2027"></a><figcaption><b>Timeline</b><span>Orange markers are scope decisions; hollow markers are planned. The three-scope start date is approximate.</span></figcaption></figure>
+    <div class="timeline">
+      <div class="tl-line" data-progress aria-hidden="true"><i></i></div>
+      <div class="step"><span class="step-n" aria-hidden="true">01</span><div><p class="eyebrow step-date">Early October 2026</p><h3>Three candidate scopes</h3><p>Pairs of teammates researched fusing, spacer cable and tree wire, and fire detection. I co-led fire detection and presented its pros, cons and feasibility to FortisBC at the first client milestone on October 13.</p></div></div><div class="step"><span class="step-n" aria-hidden="true">02</span><div><p class="eyebrow step-date">October 26</p><h3>Lock the problem</h3><p>We locked the scope on preventing ignition at the source. Early detection of high-impedance faults became the main focus and non-expulsion fusing the second. Fire detection was set aside so the team could focus on stopping ignition at the source.</p></div></div><div class="step"><span class="step-n" aria-hidden="true">03</span><div><p class="eyebrow step-date">November 6</p><h3>Pick the depth</h3><p>We proposed one high-risk feeder, a regional study, or the whole FortisBC system, and chose the single feeder. It is achievable by April 2027 and gives a specific answer about what to install and where. The cost is that results must be re-checked before use on other feeders.</p><figure class="fig " data-reveal="clip"><a class="fig-zoom" href="assets/img/figures/fig5-spec-selection.png" target="_blank" rel="noopener" data-cursor="Zoom" aria-label="Open Figure 3 full size"><img src="assets/img/figures/fig5-spec-selection.png" width="1600" height="500" loading="lazy" decoding="async" alt="Figure 3: Specification options at client milestone 2"></a><figcaption><b>Figure 3</b><span>Specifications presented at client milestone 2, November 6.</span></figcaption></figure></div></div><div class="step"><span class="step-n" aria-hidden="true">04</span><div><p class="eyebrow step-date">November 26</p><h3>Rework the options</h3><p>After that meeting we went back to the option list. Vegetation clearing is restricted in places like parks and protected areas, so we added vegetation management and tree wire (insulated conductor) to the study for those sections, then compared every option side by side [4], [5].</p><figure class="fig " data-reveal="clip"><a class="fig-zoom" href="assets/img/figures/fig4-solution-landscape.png" target="_blank" rel="noopener" data-cursor="Zoom" aria-label="Open Figure 4 full size"><img src="assets/img/figures/fig4-solution-landscape.png" width="1600" height="1040" loading="lazy" decoding="async" alt="Figure 4: Solution landscape"></a><figcaption><b>Figure 4</b><span>RF monitoring capabilities are IND Technology's claims for its Early Fault Detection (EFD) system [5], not independent results.</span></figcaption></figure></div></div><div class="step"><span class="step-n" aria-hidden="true">05</span><div><p class="eyebrow step-date">December 3</p><h3>Check the plan for failure</h3><p>Before starting the analysis we ran a failure mode and effects analysis (FMEA) on 27 ways things could go wrong: in the technologies, in installation, in our own project, and in doing nothing [6]. The top two risks are a high-impedance fault going undetected.</p><figure class="fig " data-reveal="clip"><a class="fig-zoom" href="assets/img/figures/fig6-fmea-top10.png" target="_blank" rel="noopener" data-cursor="Zoom" aria-label="Open Figure 5 full size"><img src="assets/img/figures/fig6-fmea-top10.png" width="1600" height="890" loading="lazy" decoding="async" alt="Figure 5: Top FMEA risks"></a><figcaption><b>Figure 5</b><span>Revised scores are team estimates and assume FortisBC carries out the actions.</span></figcaption></figure></div></div><div class="step planned"><span class="step-n" aria-hidden="true">06</span><div><p class="eyebrow step-date">January to April 2027</p><h3>Next: the feeder model</h3><p>We will build a hypothetical high-risk feeder and a set of test faults, apply a repeatable wildfire risk matrix to each section, score the options, and give FortisBC a recommendation with a cost-benefit case. There is no hardware prototype; the feeder model is the design we will keep revising.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-theme="dark" id="explorer">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>03 · Interactive</p>
+      <h2 class="h-display" data-split>Which layer can <em>respond?</em></h2>
+      <p class="lead muted" data-reveal style="max-width:60ch;margin:0">Pick a fault type to see what each protection layer does with it. Built from the team's public-source review, not a simulation. RF monitoring entries are vendor claims.</p>
+    </div>
+    <div class="explorer" id="xp" data-reveal>
+      <div class="picks" role="group" aria-label="Fault type"></div>
+      <p class="xp-desc"></p>
+      <div class="layers" aria-live="polite"></div>
+      <p class="xp-foot">Dashed outline = vendor claim (IND Technology, via the EPRI wildfire technology database), not independently verified. Real performance depends on settings, fault signature and sensor placement.</p>
+      <noscript><p>The interactive needs JavaScript. In short: overcurrent protection clears bolted faults but usually misses high-impedance faults; relay HIF algorithms may detect some; RF monitoring is claimed by its vendor to detect and locate arcing and pre-failure discharge.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-theme="light" id="problems">
+  <div class="contours"></div>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>04 · Constraints</p>
+      <h2 class="h-display" data-split>Problems we <em>ran into</em></h2>
+    </div>
+    <div class="pcards3">
+      <article class="prob" data-reveal><span class="eyebrow">A</span><h3>Confidential data</h3><p>Utility feeder data is confidential, so the study uses a hypothetical feeder built from public information. That lowers confidence in absolute numbers; we accepted it to keep the work shareable and on schedule.</p></article>
+      <article class="prob" data-reveal style="transition-delay:.1s"><span class="eyebrow">B</span><h3>Vendor numbers</h3><p>Much published detection performance comes from vendors. We label those figures as claims and rank them below standards and peer-reviewed sources.</p></article>
+      <article class="prob" data-reveal style="transition-delay:.2s"><span class="eyebrow">C</span><h3>Trusting the risk method</h3><p>A method that misjudges real fire risk is our third-highest FMEA risk, so we combine several risk factors and run sensitivity checks.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-theme="light" id="my-part">
+  <div class="wrap split">
+    <div class="sticky">
+      <p class="eyebrow"><span class="dot"></span>05 · Contribution</p>
+      <h2 class="h-display" style="margin-top:20px" data-split>My <em>part</em></h2>
+    </div>
+    <div>
+      <ol class="parts">
+        <li data-reveal><span>01</span>Wrote the design brief introduction, including how wildfire risk affects FortisBC as the client</li>
+        <li data-reveal><span>02</span>Wrote the regulatory and policy constraints section</li>
+        <li data-reveal><span>03</span>Co-wrote the solution landscape with Ty Oleksyn, covering protection equipment in use today</li>
+        <li data-reveal><span>04</span>Co-led the fire detection scope at milestone 1 and co-presented the single-feeder specification at milestone 2</li>
+      </ol>
+      <p class="team" data-reveal><b>Team ESTI-S5:</b> Ty Oleksyn, Dominic Koziol, Mori Gilbert, Raj Bhandal, Geyser Amani and Eddie Samuel. Client: FortisBC Electric. UBC Okanagan School of Engineering.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-theme="light" id="references" style="padding-top:0">
+  <div class="wrap split">
+    <div><p class="eyebrow"><span class="dot"></span>06 · Sources</p><h2 class="h-display" style="margin-top:20px;font-size:clamp(40px,5vw,80px)">References</h2></div>
+    <ol class="refs" data-reveal><li><span>FortisBC Inc., "Statement regarding the B.C. Utilities Commission's decision on Public Safety Power Shutoffs," Jun. 23, 2025. <a href="https://www.fortisbc.com/about-us/news-events/media-centre-details/2025/06/23/statement-regarding-the-bc-utilities-commission-s-decision-on-public-safety-power-shutoffs" target="_blank" rel="noopener">Link</a></span></li><li><span>Eaton, "Utility fuses: Fundamentals of utility fuses," 2026. <a href="https://www.eaton.com/us/en-us/products/medium-voltage-power-distribution-control-systems/utility-fuses/fuses--fundamentals-of-fuses.html" target="_blank" rel="noopener">Link</a></span></li><li><span>EPRI, "Ignition scenarios and solution options," Technical Brief 3002025027, Jun. 2022.</span></li><li><span>Eaton, "Current limiting fuses," Vol. 14, Tab 3, CA08100016E, Aug. 2011. <a href="https://www.eaton.com/content/dam/eaton/markets/for-safety-sake/files/current-limiting-fuses.pdf" target="_blank" rel="noopener">Link</a></span></li><li><span>EPRI, "IND.T EFD device," Wildfire Technology Database, 2026. <a href="https://distribution.epri.com/wildfire/public/wildfire-tech-database/grid-monitoring/efd/" target="_blank" rel="noopener">Link</a></span></li><li><span>IEC 60812:2018, Failure Modes and Effects Analysis (FMEA and FMECA), ed. 3.0.</span></li><li><span>Engineers and Geoscientists BC, "Code of Ethics," 2021. <a href="https://www.egbc.ca/Complaints-Discipline/Code-of-Ethics" target="_blank" rel="noopener">Link</a></span></li></ol>
+  </div>
+</section>
+
+<a class="next" href="reflection.html" data-theme="dark" data-cursor="Next"><span class="eyebrow">Next page</span><span class="next-title">My <em>reflection</em> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M5.5 3H13v7.5"/></svg></span></a>
+
+</main>
+<footer class="foot" id="contact" data-theme="dark">
+  <div class="foot-panel">
+    <canvas class="thermal" data-thermal="embers" data-seed="21" aria-hidden="true"></canvas>
+    <div class="contours"></div>
+    <div class="foot-top">
+      <p class="eyebrow"><span class="dot"></span>Contact</p>
+      <h2 class="foot-title" data-split>Get in <em>touch</em></h2>
+      <p class="s" data-reveal>Email me or connect on LinkedIn.</p>
+      <div class="btns" data-reveal>
+        <a class="btn btn-ember" href="mailto:rajkanver.bhandal@gmail.com" data-magnetic>Email <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M5.5 3H13v7.5"/></svg></a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/raj-bhandal/" target="_blank" rel="noopener" data-magnetic>LinkedIn <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M5.5 3H13v7.5"/></svg></a>
+      </div>
+      <a class="foot-mail" href="mailto:rajkanver.bhandal@gmail.com">rajkanver.bhandal@gmail.com</a>
+    </div>
+    <div class="foot-cols">
+      <div><h4 class="eyebrow">Pages</h4><ul><li><a href="index.html">About me</a></li><li><a href="capstone.html">Capstone</a></li><li><a href="reflection.html">Reflection</a></li></ul></div>
+      <div><h4 class="eyebrow">Connect</h4><ul><li><a href="https://www.linkedin.com/in/raj-bhandal/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:rajkanver.bhandal@gmail.com">Email</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>© 2026 Raj Bhandal · Electrical Engineering, UBC Okanagan</span><a class="to-top" href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+</body>
+</html>
