@@ -225,7 +225,8 @@
 
   /* ---------- boot: preloader or curtain reveal ---------- */
   const pre = $(".preloader");
-  const firstVisit = !sessionStorage.getItem("rb-seen");
+  const store = { get(k) { try { return sessionStorage.getItem(k); } catch (e) { return "1"; } }, set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} } };
+  const firstVisit = !store.get("rb-seen");
   const start = () => { body.classList.add("ready"); layoutPins(); };
   function reveal() {
     if (curtain && !reduce && doc.classList.contains("curtain-in")) {
@@ -237,7 +238,7 @@
     setTimeout(start, reduce ? 0 : 250);
   }
   if (pre && firstVisit && !reduce) {
-    sessionStorage.setItem("rb-seen", "1");
+    store.set("rb-seen", "1");
     const cnt = $(".pl-count", pre), bar = $(".pl-bar", pre), t0 = performance.now(), dur = 1500;
     let fontsReady = false; (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => fontsReady = true);
     const step = now => {
