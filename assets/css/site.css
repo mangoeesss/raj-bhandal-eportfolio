@@ -167,7 +167,7 @@ body[data-theme="light"] .btn-ember:hover{color:var(--cream)}
 .wipe.in>.wipe-t{animation:appear .01s linear .55s forwards}
 @keyframes wipe{0%{transform:scaleX(0);transform-origin:left}50%{transform:scaleX(1);transform-origin:left}50.1%{transform-origin:right}100%{transform:scaleX(0);transform-origin:right}}
 @keyframes appear{to{opacity:1}}
-.scrub .sw{opacity:.16;transition:opacity .25s linear}
+.scrub .sw{opacity:.16;transition:opacity .25s linear;white-space:nowrap}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
